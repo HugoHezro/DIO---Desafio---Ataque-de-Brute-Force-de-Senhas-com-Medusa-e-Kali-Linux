@@ -17,14 +17,14 @@ Demonstrar na prática como funciona um ataque de força bruta (brute force) con
 * **Máquina Atacante:** Kali Linux
 * **Máquina Alvo (Lab):** Metasploitable 2 *(ou substitua pelo ambiente utilizado)*
 * **Ferramenta Principal:** [Medusa](https://github.com/jmk-foofus/medusa) (paralelizador de ataques de força bruta)
-* **Wordlists:** `rockyou.txt` ou listas customizadas de usuários e senhas
+* **Wordlists:** `senhas_spray.txt`,`pass.txt`  ou listas customizadas de usuários e senhas
 
 ---
 
 ## 🚀 Metodologia / Passo a Passo
 
 ### 1. Preparação das Wordlists
-Criação ou seleção dos arquivos contendo possíveis nomes de usuário (`users.txt`) e senhas (`passwords.txt`) para o ataque.
+Criação ou seleção dos arquivos contendo possíveis nomes de usuário (`smb_users.txt`) e senhas (`senhas_spray.txt`) para o ataque.
 
 ### 2. Identificação do Alvo
 Verificação da conectividade e das portas/serviços abertos na máquina alvo (ex.: `nmap <IP_DO_ALVO>`).
